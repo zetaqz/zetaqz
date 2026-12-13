@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">🌙 Vibecoder</h1>
+<p align="center"><b>Creator of Lunarion</b> · Luau · Lua 5.1</p>
 
-<!--
-**zetaqz/zetaqz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=lua&logoColor=white">
+  <img src="https://img.shields.io/badge/Lua_5.1-2C2D72?style=for-the-badge&logo=lua&logoColor=white">
+  <img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=white">
+</p>
 
-Here are some ideas to get you started:
+### ✦ Lunarion
+A Luau UI library with 8 built-in themes and smooth, polished controls.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✦ What I do
+- 🧩 Build UI libraries
+- 🔒 Obfuscate Lua
+- 🔓 Deobfuscate it too
